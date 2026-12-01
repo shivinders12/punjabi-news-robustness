@@ -1,0 +1,144 @@
+{
+  "kmeans": {
+    "ARI": 0.4434,
+    "NMI": 0.5211,
+    "Purity": 0.7734
+  },
+  "apriori": {
+    "Health": [
+      {
+        "pair": "ਤਾਂ + ਹੋ",
+        "support": 0.2,
+        "count": 371
+      },
+      {
+        "pair": "ਇਹ + ਤਾਂ",
+        "support": 0.163,
+        "count": 302
+      },
+      {
+        "pair": "ਇਹ + ਹੋ",
+        "support": 0.15,
+        "count": 279
+      },
+      {
+        "pair": "ਤੁਸੀਂ + ਹੋ",
+        "support": 0.133,
+        "count": 246
+      },
+      {
+        "pair": "ਤਾਂ + ਤੁਸੀਂ",
+        "support": 0.103,
+        "count": 192
+      }
+    ],
+    "Crime": [
+      {
+        "pair": "ਕਤਲ + ਕੇ",
+        "support": 0.05,
+        "count": 72
+      },
+      {
+        "pair": "ਕੇ + ਮਾਰ",
+        "support": 0.04,
+        "count": 58
+      },
+      {
+        "pair": "ਕਤਲ + ਮਾਰ",
+        "support": 0.036,
+        "count": 53
+      },
+      {
+        "pair": "News + ਕਤਲ",
+        "support": 0.035,
+        "count": 51
+      },
+      {
+        "pair": "News + ਕੇ",
+        "support": 0.034,
+        "count": 50
+      }
+    ],
+    "World": [
+      {
+        "pair": "ਮੌਤ + ਲੋਕਾਂ",
+        "support": 0.157,
+        "count": 88
+      },
+      {
+        "pair": "ਜ਼ਖਮੀ + ਮੌਤ",
+        "support": 0.088,
+        "count": 49
+      },
+      {
+        "pair": "ਅਮਰੀਕਾ + ਮੌਤ",
+        "support": 0.064,
+        "count": 36
+      },
+      {
+        "pair": "ਨੌਜਵਾਨ + ਮੌਤ",
+        "support": 0.054,
+        "count": 30
+      },
+      {
+        "pair": "ਕਾਰਨ + ਮੌਤ",
+        "support": 0.047,
+        "count": 26
+      }
+    ],
+    "Education": [
+      {
+        "pair": "ਸਕੂਲ + ਸਰਕਾਰੀ",
+        "support": 0.1,
+        "count": 46
+      },
+      {
+        "pair": "ਬੈਂਸ + ਹਰਜੋਤ",
+        "support": 0.093,
+        "count": 43
+      },
+      {
+        "pair": "ਪੰਜਾਬ + ਸਿੱਖਿਆ",
+        "support": 0.082,
+        "count": 38
+      },
+      {
+        "pair": "ਸਕੂਲਾਂ + ਸਰਕਾਰੀ",
+        "support": 0.074,
+        "count": 34
+      },
+      {
+        "pair": "ਪੰਜਾਬ + ਸਕੂਲ",
+        "support": 0.074,
+        "count": 34
+      }
+    ],
+    "Sports": [
+      {
+        "pair": "ਮੀਤ + ਹੇਅਰ",
+        "support": 0.07,
+        "count": 28
+      },
+      {
+        "pair": "ਟੀਮ + ਭਾਰਤੀ",
+        "support": 0.067,
+        "count": 27
+      },
+      {
+        "pair": "ਕੱਪ + ਵਿਸ਼ਵ",
+        "support": 0.065,
+        "count": 26
+      },
+      {
+        "pair": "ਭਾਰਤ + ਮੈਚ",
+        "support": 0.052,
+        "count": 21
+      },
+      {
+        "pair": "ਅੱਜ + ਮੈਚ",
+        "support": 0.047,
+        "count": 19
+      }
+    ]
+  }
+}
