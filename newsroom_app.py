@@ -476,6 +476,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    server = ThreadingHTTPServer(("127.0.0.1", 8001), Handler)
-    print("Newsroom Batch Sorter running at http://localhost:8001")
+    port = int(os.environ.get("PORT", 8001))
+    server = ThreadingHTTPServer(("0.0.0.0", port), Handler)
+    print(f"Newsroom Batch Sorter running at http://localhost:{port}")
     server.serve_forever()
