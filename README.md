@@ -1,5 +1,7 @@
 # Punjabi News Classification: Robustness Under Romanization, Typos & Code-Mixing
 
+**Live Demo:** https://punjabi-news-robustness.onrender.com/
+
 A controlled machine learning robustness study evaluating 7 classical ML models (UML501) on **4,731 deduplicated Punjabi news headlines** across **Word TF-IDF** vs. **Character n-gram TF-IDF** under clean, Romanized, typo-perturbed, English code-mixed, and combined test conditions—plus noise-augmented retraining, K-Means clustering, Apriori pattern mining, and two interactive web apps.
 
 ---
